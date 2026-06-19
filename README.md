@@ -81,3 +81,26 @@ from traffic images and video frames.
 
 B.Tech Computer Science and Engineering
 SASTRA Deemed University
+
+## Validation Results
+
+### Ground Truth Labels
+![Labels Batch 0](val_batch0_labels.jpg)
+
+### Predictions Batch 0
+![Predictions Batch 0](val_batch0_pred.jpg)
+
+### Ground Truth Labels Batch 1
+![Labels Batch 1](val_batch1_labels.jpg)
+
+### Predictions Batch 1
+![Predictions Batch 1](val_batch1_pred.jpg)
+
+## Training Curves
+
+![Training Results](results.png)
+
+## Confusion Matrix
+
+![Confusion Matrix]
+(confusion_matrix.png)
