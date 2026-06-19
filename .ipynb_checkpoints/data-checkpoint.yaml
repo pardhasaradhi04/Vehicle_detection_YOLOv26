@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['awning-tricycle', 'bicycle', 'bus', 'car', 'motor', 'pedestrian', 'people', 'tricycle', 'truck', 'van']
+
+roboflow:
+  workspace: gundrallapardhasaradhi-78
+  project: visdrone-1as21-zj67h
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/gundrallapardhasaradhi-78/visdrone-1as21-zj67h/dataset/dataset

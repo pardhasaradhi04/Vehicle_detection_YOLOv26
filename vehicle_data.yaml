@@ -1,0 +1,11 @@
+
+train: vehicle_dataset/train/images
+val: vehicle_dataset/valid/images
+
+nc: 4
+
+names:
+  0: car
+  1: van
+  2: truck
+  3: bus

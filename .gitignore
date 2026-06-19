@@ -1,0 +1,8 @@
+runs/
+frames/
+train/
+valid/
+test/
+yolo26_env/
+*.pt
+*.cache
